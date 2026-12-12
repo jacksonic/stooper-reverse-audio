@@ -1,0 +1,6 @@
+{
+  "name": "Reverse Audio Recorder",
+  "description": "Record audio clips through your microphone and play them backwards or forward with interactive waveform visualization, speed control, and export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
